@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-eu-platform-worker-mcp -->
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/meok-eu-platform-worker-mcp.html)
 
 # meok-eu-platform-worker-mcp
 
@@ -62,7 +61,6 @@ pip install meok-eu-platform-worker-mcp
 
 MIT © 2026 Nicholas Templeman / MEOK AI Labs · [haulage.app](https://haulage.app)
 
-
 ## Configuration
 
 Add to your `claude_desktop_config.json` (Claude Desktop) or your MCP client config:
@@ -86,7 +84,6 @@ Once configured, ask your assistant, for example:
 - "Use `check_employment_status_presumption` to …"
 - "Use `check_algorithmic_management_disclosure` to …"
 - "Use `check_human_oversight_decisions` to …"
-
 
 <!-- GEO-FOOTER:v1 -->
 
